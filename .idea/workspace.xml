@@ -1,17 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AirWorkflowSchedules">{}</component>
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
     <list default="true" id="3c2c5700-be0b-4eb9-9216-f9d9d90e499c" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/functional-programming/src/test/java/org/example/functionalprogramming/discount/service/DiscountServiceImpTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="DBNavigator.Project.Workspace.Settings">
+    <assistant-settings>
+      <credential-settings>
+        <credentials />
+      </credential-settings>
+      <profile-settings>
+        <profiles />
+      </profile-settings>
+      <mcp-server-settings>
+        <workspace-integration value="false" />
+        <mcp-servers />
+        <mcp-tool-approvals />
+      </mcp-server-settings>
+    </assistant-settings>
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -46,65 +62,65 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="5.328357503578697E-199" />
-      <entry key="MS500" value="2.2147192025433986E-40" />
-      <entry key="S2" value="1.2199152707763335E-10" />
-      <entry key="S5" value="1.0827591615626842E-4" />
-      <entry key="S10" value="0.010405571399796764" />
-      <entry key="S30" value="0.218317679018081" />
-      <entry key="S60" value="0.46803342361239425" />
-      <entry key="M2" value="0.7629141889349009" />
-      <entry key="M5" value="2.2613383183074713" />
-      <entry key="M10" value="4.6536930135951176" />
-      <entry key="M15" value="6.161039978050959" />
-      <entry key="M30" value="9.330603040035083" />
-      <entry key="H1" value="16.523935544592412" />
-      <entry key="H2" value="30.89547511744605" />
-      <entry key="H4" value="57.27461191129684" />
-      <entry key="D1" value="352.39565477520733" />
-      <entry key="W1" value="690.3000375392844" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.000000000017473" />
+      <entry key="S5" value="1.0000740920944395" />
+      <entry key="S10" value="1.0121356105075887" />
+      <entry key="S30" value="1.3782989172860347" />
+      <entry key="S60" value="2.2323017523256796" />
+      <entry key="M2" value="4.40619993396991" />
+      <entry key="M5" value="9.219066596426769" />
+      <entry key="M10" value="14.065679995398137" />
+      <entry key="M15" value="17.14383354635593" />
+      <entry key="M30" value="22.608597196471127" />
+      <entry key="H1" value="31.05175090987268" />
+      <entry key="H2" value="47.292020296996434" />
+      <entry key="H4" value="76.43966696750604" />
+      <entry key="D1" value="372.88326953797656" />
+      <entry key="W1" value="729.8452294256841" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0000002835290707" />
-      <entry key="MS500" value="1.049036506118547" />
-      <entry key="S2" value="1.4705761388439902" />
-      <entry key="S5" value="1.7407398209998624" />
-      <entry key="S10" value="1.9023205557668308" />
-      <entry key="S30" value="2.4926820553502966" />
-      <entry key="S60" value="3.0139690048454946" />
-      <entry key="M2" value="3.4867553767237824" />
-      <entry key="M5" value="4.7310618157933195" />
-      <entry key="M10" value="6.4690738363049265" />
-      <entry key="M15" value="7.577504187898709" />
-      <entry key="M30" value="10.471638185770951" />
-      <entry key="H1" value="17.758198812998923" />
-      <entry key="H2" value="29.732573704409678" />
-      <entry key="H4" value="49.517897789734874" />
-      <entry key="D1" value="303.5149678927646" />
-      <entry key="W1" value="590.6070012794096" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="3.4412115988457946E-175" />
+      <entry key="S5" value="1.6396199757838868E-70" />
+      <entry key="S10" value="1.2953399453695096E-35" />
+      <entry key="S30" value="2.9603410336644084E-12" />
+      <entry key="S60" value="2.6184824280249314E-6" />
+      <entry key="M2" value="0.0030601376637781775" />
+      <entry key="M5" value="0.2743771445339626" />
+      <entry key="M10" value="1.3447815252718736" />
+      <entry key="M15" value="2.353371634993803" />
+      <entry key="M30" value="5.26088055358703" />
+      <entry key="H1" value="13.27098483178617" />
+      <entry key="H2" value="29.692106682596645" />
+      <entry key="H4" value="55.49375800679654" />
+      <entry key="D1" value="313.08425293642085" />
+      <entry key="W1" value="617.1397582262086" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.0034242410988907603" />
-      <entry key="MS500" value="0.32135697494078785" />
-      <entry key="S2" value="0.8391541012129765" />
-      <entry key="S5" value="1.2687342783017999" />
-      <entry key="S10" value="1.6021509453512615" />
-      <entry key="S30" value="2.5548262989585577" />
-      <entry key="S60" value="3.38422559939156" />
-      <entry key="M2" value="4.191048234745335" />
-      <entry key="M5" value="6.953598872125055" />
-      <entry key="M10" value="11.092098347965852" />
-      <entry key="M15" value="13.713465702982589" />
-      <entry key="M30" value="19.784717045324072" />
-      <entry key="H1" value="34.26812982164051" />
-      <entry key="H2" value="60.617071101104834" />
-      <entry key="H4" value="106.7841728501856" />
-      <entry key="D1" value="655.903549333228" />
-      <entry key="W1" value="1280.9050790536512" />
+      <entry key="MS100" value="0.9460576467255959" />
+      <entry key="MS500" value="0.9889709163809315" />
+      <entry key="S2" value="0.9972312513686868" />
+      <entry key="S5" value="0.9989640103983317" />
+      <entry key="S10" value="1.0114388955913747" />
+      <entry key="S30" value="1.3766152869850337" />
+      <entry key="S60" value="2.2300681276149383" />
+      <entry key="M2" value="4.406741423861373" />
+      <entry key="M5" value="9.488975886847879" />
+      <entry key="M10" value="15.402414527776203" />
+      <entry key="M15" value="19.488199351928063" />
+      <entry key="M30" value="27.860587424458558" />
+      <entry key="H1" value="44.313352297357866" />
+      <entry key="H2" value="76.97443533196083" />
+      <entry key="H4" value="131.92479285147286" />
+      <entry key="D1" value="685.960270071724" />
+      <entry key="W1" value="1346.982946921269" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
-    <option name="selectedTabId" value="ProjectErrors" />
+    <option name="selectedTabId" value="CurrentFile" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 6
@@ -158,7 +174,7 @@
     "project.structure.proportion": "0.28846154",
     "project.structure.side.proportion": "0.2",
     "run.configurations.included.in.services": "true",
-    "settings.editor.selected.configurable": "reference.projectsettings.compiler.javacompiler",
+    "settings.editor.selected.configurable": "editor.preferences.completion.inline",
     "to.speed.mode.migration.done": "true"
   }
 }]]></component>
@@ -315,8 +331,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
-        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
       </set>
     </attachedChunks>
   </component>
