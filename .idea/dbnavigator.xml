@@ -6,16 +6,16 @@
   </component>
   <component name="DBNavigator.Project.DataEditorManager">
     <record-view-column-sorting-type value="BY_INDEX" />
-    <value-preview-text-wrapping value="true" />
+    <value-preview-text-wrapping value="false" />
     <value-preview-pinned value="false" />
   </component>
   <component name="DBNavigator.Project.DatabaseAssistantManager">
     <assistants>
-      <assistant-state connection-id="8c9fea24-38ba-4554-a10d-9cc4ac2716ba" assistant-type="PUBLIC" default-profile-name="" selected-chat-id="" availability="AVAILABLE" acknowledgement="NONE" selected="true">
+      <assistant-state connection-id="8c9fea24-38ba-4554-a10d-9cc4ac2716ba" assistant-type="SELECT_AI" default-profile-name="" selected-chat-id="" availability="UNAVAILABLE" acknowledgement="NONE">
         <tools />
         <mcp-servers />
       </assistant-state>
-      <assistant-state connection-id="8c9fea24-38ba-4554-a10d-9cc4ac2716ba" assistant-type="SELECT_AI" default-profile-name="" selected-chat-id="" availability="UNAVAILABLE" acknowledgement="NONE">
+      <assistant-state connection-id="8c9fea24-38ba-4554-a10d-9cc4ac2716ba" assistant-type="PUBLIC" default-profile-name="" selected-chat-id="" availability="AVAILABLE" acknowledgement="NONE" selected="true">
         <tools />
         <mcp-servers />
       </assistant-state>
@@ -32,23 +32,20 @@
   </component>
   <component name="DBNavigator.Project.DatabaseConsoleManager">
     <connection id="8c9fea24-38ba-4554-a10d-9cc4ac2716ba">
-      <console name="Connection 1" type="STANDARD" schema="postgres" session="Main"><![CDATA[--CREATE TABLE public.students(
---
---id uuid primary key,
---full_name varchar not null,
---age int not null,
---email varchar unique not null,
---password varchar not null,
---is_login boolean not null,
---score float,
---final_score float
+      <console name="Connection 1" type="STANDARD" schema="postgres" session="Main"><![CDATA[CREATE TABLE public.students(
 
---)
+id uuid primary key,
+full_name varchar not null,
+age int not null,
+email varchar unique not null,
+password varchar not null,
+is_login boolean not null,
+score float,
+final_score float
 
---SELECT * FROM public.students;
+)
 
-insert into public.students(id,full_name,age,email,password,is_login,score,final_score)
-values('550e8400-e29b-41d4-a716-446655440000','ahmed omar',22,'ahmedomar@gmail.com','12334@qwe12',true,1.1,2.1)]]></console>
+alter table public.students add column created_at timestamp;]]></console>
     </connection>
   </component>
   <component name="DBNavigator.Project.DatabaseEditorStateManager">
@@ -56,8 +53,8 @@ values('550e8400-e29b-41d4-a716-446655440000','ahmed omar',22,'ahmedomar@gmail.c
   </component>
   <component name="DBNavigator.Project.DatabaseFileManager">
     <open-files>
-      <object connection-id="8c9fea24-38ba-4554-a10d-9cc4ac2716ba" object-ref="consoles/Connection 1" />
       <object connection-id="8c9fea24-38ba-4554-a10d-9cc4ac2716ba" object-ref="schemas/public/tables/students" />
+      <object connection-id="8c9fea24-38ba-4554-a10d-9cc4ac2716ba" object-ref="consoles/Connection 1" />
     </open-files>
   </component>
   <component name="DBNavigator.Project.DatabasePrerequisiteManager">
@@ -80,6 +77,9 @@ values('550e8400-e29b-41d4-a716-446655440000','ahmed omar',22,'ahmedomar@gmail.c
   <component name="DBNavigator.Project.ObjectQuickFilterManager">
     <last-used-operator value="EQUAL" />
     <filters />
+  </component>
+  <component name="DBNavigator.Project.ScriptExecutionManager" clear-outputs="true">
+    <recently-used-interfaces />
   </component>
   <component name="DBNavigator.Project.Settings">
     <states>

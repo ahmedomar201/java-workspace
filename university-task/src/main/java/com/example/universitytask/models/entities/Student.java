@@ -1,22 +1,48 @@
 package com.example.universitytask.models.entities;
 
 import com.example.universitytask.errors.exceptions.LogoutException;
+import jakarta.persistence.*;
 import lombok.Builder;
 import lombok.Data;
+import lombok.NoArgsConstructor;
 
+import java.sql.Timestamp;
 import java.util.UUID;
 
 @Data
-@Builder
+@Entity
+@NoArgsConstructor
+@Table(name ="students")
+
 public class Student {
+    @Id
+    @Column
+    @GeneratedValue(strategy = GenerationType.UUID)
     private UUID id;
+
+    @Column(name = "full_name",length = 31,nullable = false)
     private String fullName;
+
+    @Column(name = "age",nullable = false)
     private int age;
+
+    @Column(name = "email",nullable = false,unique = true)
     private String email;
+
+    @Column(name = "password",nullable = false)
     private String password;
+
+    @Column(name = "is_login",nullable = false)
     private boolean isLoggedIn;
+
+    @Column(name = "score")
     private float score;
+
+    @Column(name = "final_score")
     private float finalScore;
+
+    @Column(name = "created_at")
+    private Timestamp createdAt;
 
     public boolean isPassedExam() {
         return (score / finalScore) > 0.5F;
@@ -45,5 +71,87 @@ public class Student {
                 ", score=" + score +
                 ", finalScore=" + finalScore +
                 '}';
+    }
+
+    public Student(StudentBuilder  builder) {
+        this.id = builder.id;
+        this.fullName = builder.fullName;
+        this.age = builder.age;
+        this.email = builder.email;
+        this.password = builder.password;
+        this.isLoggedIn = builder.isLoggedIn;
+        this.score = builder.score;
+        this.finalScore = builder.finalScore;
+        this.createdAt = builder.createdAt;
+    }
+
+    public static StudentBuilder builder() {
+        return new StudentBuilder();
+    }
+
+    public static class StudentBuilder{
+
+        private UUID id;
+
+        private String fullName;
+
+        private int age;
+
+        private String email;
+
+        private String password;
+
+        private boolean isLoggedIn;
+
+        private float score;
+
+        private float finalScore;
+
+        private Timestamp createdAt;
+
+
+
+        public StudentBuilder id(UUID id) {
+            this.id = id;
+            return this;
+        }
+
+        public StudentBuilder fullName(String fullName) {
+            this.fullName = fullName;
+            return this;
+        }
+        public StudentBuilder age(int age) {
+            this.age = age;
+            return this;
+        }
+
+        public StudentBuilder email(String email) {
+            this.email = email;
+            return this;
+        }
+        public StudentBuilder password(String password) {
+            this.password = password;
+            return this;
+        }
+        public StudentBuilder isLoggedIn(boolean isLoggedIn) {
+            this.isLoggedIn = isLoggedIn;
+            return this;
+        }
+        public StudentBuilder score(float score) {
+            this.score = score;
+            return this;
+        }
+        public StudentBuilder finalScore(float finalScore) {
+            this.finalScore = finalScore;
+            return this;
+        }
+
+        public StudentBuilder createdAt(Timestamp createdAt) {
+            this.createdAt = createdAt;
+            return this;
+        }
+        public Student build() {
+            return new Student();
+        }
     }
 }
