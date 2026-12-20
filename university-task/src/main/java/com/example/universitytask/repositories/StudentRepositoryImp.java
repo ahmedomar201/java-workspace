@@ -1,12 +1,13 @@
 package com.example.universitytask.repositories;
 
 import com.example.universitytask.errors.exceptions.RegisterException;
+import com.example.universitytask.errors.exceptions.StudentException;
 import com.example.universitytask.models.entities.Student;
+import jakarta.persistence.*;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Repository;
 
 import java.util.Collection;
-import java.util.Comparator;
 import java.util.Optional;
 import java.util.UUID;
 
@@ -14,46 +15,102 @@ import java.util.UUID;
 @RequiredArgsConstructor
 public class StudentRepositoryImp implements StudentRepository {
 
-    private final DbService dbService;
+    private final EntityManager entityManager;
 
     @Override
     public Optional<Student> findByEmail(final String email)
-            throws RegisterException {
-        return dbService.findByEmail(email);
+            throws StudentException {
+        final String sql = "select s from Student s where s.email=:email";
+
+        final TypedQuery<Student> typedQuery = entityManager.createQuery(sql, Student.class);
+        typedQuery.setParameter("email", email);
+
+        try {
+            return Optional.of(typedQuery.getSingleResult());
+        } catch (final NoResultException e) {
+            return Optional.empty();
+        } catch (final NonUniqueResultException e) {
+            throw new StudentException("email already exists");
+        }
     }
+
     @Override
     public Optional<Student> findById(final UUID id)
             throws RegisterException {
-        return dbService.findById(id);
+                return Optional.ofNullable(entityManager.find(Student.class, id));
+
+//        return entityManager.findById(id);
     }
+
     @Override
     public Collection<Student> findAllSortedByAge() {
-        return dbService.findAll()
-                .stream()
-                .sorted(Comparator.comparingInt(Student::getAge))
-                .toList();
+
+        return entityManager
+                .createQuery("select s from Student s order by s.age", Student.class).getResultList();
+
     }
+
     @Override
     public Collection<Student> findAllSucceeded() {
-        return dbService.findAll()
-                .stream()
-                .filter(Student::isPassedExam)
-                .toList();
+        return entityManager.createQuery(
+                        "SELECT s FROM Student s WHERE s.score > s.finalScore * 0.5 "
+                                + "AND s.isArchived = FALSE", Student.class)
+                .getResultList();
+
     }
+
     @Override
     public void save(final Student student) {
-        dbService.saveOrUpdate(student);
+
+
+        final String sql = "UPDATE students SET full_name = :fullName, age = :age, email = :email, " +
+                "password = :password, is_login = :isLogin, score = :score, final_score = :finalScore, " +
+                "created_at = :createdAt WHERE id = :id";
+
+        final Query query = entityManager.createNativeQuery(sql);
+        query.setParameter("id", student.getId());
+        query.setParameter("fullName", student.getFullName());
+        query.setParameter("age", student.getAge());
+        query.setParameter("email", student.getEmail());
+        query.setParameter("password", student.getPassword());
+        query.setParameter("isLogin", student.isLoggedIn());
+        query.setParameter("score", student.getScore());
+        query.setParameter("finalScore", student.getFinalScore());
+        query.setParameter("createdAt", student.getCreatedAt());
+
+        query.executeUpdate();
     }
+
     @Override
     public void delete(final UUID id) {
-        dbService.delete(id);
+
+        final String sql = "DELETE FROM students WHERE id = :id";
+        final Query query = entityManager.createNativeQuery(sql);
+        query.setParameter("id", id);
+        query.executeUpdate();
     }
+
     @Override
     public void deleteAll() {
-        dbService.clear();
+        entityManager.clear();
     }
+
     @Override
     public void update(final Student student) {
-        dbService.saveOrUpdate(student);
+        final String nativeQuery = "UPDATE students SET full_name = :fullName, age = :age, email = :email, " +
+                "password = :password, is_login = :isLogin, score = :score, final_score = :finalScore, " +
+                "created_at = :createdAt WHERE id = :id";
+
+        final Query query = entityManager.createNativeQuery(nativeQuery);
+        query.setParameter("id", student.getId());
+        query.setParameter("fullName", student.getFullName());
+        query.setParameter("age", student.getAge());
+        query.setParameter("email", student.getEmail());
+        query.setParameter("password", student.getPassword());
+        query.setParameter("isLogin", student.isLoggedIn());
+        query.setParameter("score", student.getScore());
+        query.setParameter("finalScore", student.getFinalScore());
+        query.setParameter("createdAt", student.getCreatedAt());
+        query.executeUpdate();
     }
 }

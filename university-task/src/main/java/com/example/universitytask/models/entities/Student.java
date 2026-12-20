@@ -2,7 +2,6 @@ package com.example.universitytask.models.entities;
 
 import com.example.universitytask.errors.exceptions.LogoutException;
 import jakarta.persistence.*;
-import lombok.Builder;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
@@ -12,27 +11,27 @@ import java.util.UUID;
 @Data
 @Entity
 @NoArgsConstructor
-@Table(name ="students")
+@Table(name = "students")
 
 public class Student {
     @Id
-    @Column
+    @Column(updatable = false)
     @GeneratedValue(strategy = GenerationType.UUID)
     private UUID id;
 
-    @Column(name = "full_name",length = 31,nullable = false)
+    @Column(name = "full_name", length = 31, nullable = false)
     private String fullName;
 
-    @Column(name = "age",nullable = false)
+    @Column(name = "age", nullable = false)
     private int age;
 
-    @Column(name = "email",nullable = false,unique = true)
+    @Column(name = "email", nullable = false, unique = true)
     private String email;
 
-    @Column(name = "password",nullable = false)
+    @Column(name = "password", nullable = false)
     private String password;
 
-    @Column(name = "is_login",nullable = false)
+    @Column(name = "is_login", nullable = false)
     private boolean isLoggedIn;
 
     @Column(name = "score")
@@ -43,10 +42,6 @@ public class Student {
 
     @Column(name = "created_at")
     private Timestamp createdAt;
-
-    public boolean isPassedExam() {
-        return (score / finalScore) > 0.5F;
-    }
 
     public void login() {
         isLoggedIn = true;
@@ -73,7 +68,7 @@ public class Student {
                 '}';
     }
 
-    public Student(StudentBuilder  builder) {
+    private Student(StudentBuilder builder) {
         this.id = builder.id;
         this.fullName = builder.fullName;
         this.age = builder.age;
@@ -89,7 +84,7 @@ public class Student {
         return new StudentBuilder();
     }
 
-    public static class StudentBuilder{
+    public static class StudentBuilder {
 
         private UUID id;
 
@@ -110,7 +105,6 @@ public class Student {
         private Timestamp createdAt;
 
 
-
         public StudentBuilder id(UUID id) {
             this.id = id;
             return this;
@@ -120,6 +114,7 @@ public class Student {
             this.fullName = fullName;
             return this;
         }
+
         public StudentBuilder age(int age) {
             this.age = age;
             return this;
@@ -129,18 +124,22 @@ public class Student {
             this.email = email;
             return this;
         }
+
         public StudentBuilder password(String password) {
             this.password = password;
             return this;
         }
+
         public StudentBuilder isLoggedIn(boolean isLoggedIn) {
             this.isLoggedIn = isLoggedIn;
             return this;
         }
+
         public StudentBuilder score(float score) {
             this.score = score;
             return this;
         }
+
         public StudentBuilder finalScore(float finalScore) {
             this.finalScore = finalScore;
             return this;
@@ -150,6 +149,7 @@ public class Student {
             this.createdAt = createdAt;
             return this;
         }
+
         public Student build() {
             return new Student();
         }
