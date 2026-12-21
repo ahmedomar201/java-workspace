@@ -9,7 +9,8 @@ public record StudentUpdate(
         int age,
         String email,
         String password,
-        float score
+        float score,
+        float finalScore
 ) {
 
     public void validate() throws ValidationRules.RuleException {
@@ -20,6 +21,7 @@ public record StudentUpdate(
         ValidationRules.validate(ValidationItems.EMAIL, email);
         ValidationRules.validate(ValidationItems.PASSWORD, password);
         ValidationRules.validate(ValidationItems.SCORE, String.valueOf(score));
+        ValidationRules.validate(ValidationItems.SCORE, String.valueOf(finalScore));
 
 
     }

@@ -4,6 +4,7 @@ import com.example.universitytask.errors.exceptions.RegisterException;
 import com.example.universitytask.errors.exceptions.StudentException;
 import com.example.universitytask.models.entities.Student;
 import jakarta.persistence.*;
+import org.springframework.transaction.annotation.Transactional;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Repository;
 
@@ -18,6 +19,7 @@ public class StudentRepositoryImp implements StudentRepository {
     private final EntityManager entityManager;
 
     @Override
+    @Transactional
     public Optional<Student> findByEmail(final String email)
             throws StudentException {
         final String sql = "select s from Student s where s.email=:email";
@@ -35,6 +37,7 @@ public class StudentRepositoryImp implements StudentRepository {
     }
 
     @Override
+    @Transactional
     public Optional<Student> findById(final UUID id)
             throws RegisterException {
                 return Optional.ofNullable(entityManager.find(Student.class, id));
@@ -43,6 +46,7 @@ public class StudentRepositoryImp implements StudentRepository {
     }
 
     @Override
+    @Transactional
     public Collection<Student> findAllSortedByAge() {
 
         return entityManager
@@ -51,6 +55,7 @@ public class StudentRepositoryImp implements StudentRepository {
     }
 
     @Override
+    @Transactional
     public Collection<Student> findAllSucceeded() {
         return entityManager.createQuery(
                         "SELECT s FROM Student s WHERE s.score > s.finalScore * 0.5 "
@@ -60,12 +65,12 @@ public class StudentRepositoryImp implements StudentRepository {
     }
 
     @Override
+    @Transactional
     public void save(final Student student) {
-
-
-        final String sql = "UPDATE students SET full_name = :fullName, age = :age, email = :email, " +
-                "password = :password, is_login = :isLogin, score = :score, final_score = :finalScore, " +
-                "created_at = :createdAt WHERE id = :id";
+        final String sql = "insert into students " +
+                "(id, full_name, age, email, password, is_login, score, final_score, created_at) " +
+                "values " +
+                "(:id, :fullName, :age, :email, :password, :isLogin, :score, :finalScore, :createdAt)";
 
         final Query query = entityManager.createNativeQuery(sql);
         query.setParameter("id", student.getId());
@@ -82,6 +87,7 @@ public class StudentRepositoryImp implements StudentRepository {
     }
 
     @Override
+    @Transactional
     public void delete(final UUID id) {
 
         final String sql = "DELETE FROM students WHERE id = :id";
@@ -91,11 +97,14 @@ public class StudentRepositoryImp implements StudentRepository {
     }
 
     @Override
+    @Transactional
     public void deleteAll() {
-        entityManager.clear();
+        final String sql = "DELETE FROM Student s";
+        entityManager.createQuery(sql).executeUpdate();
     }
 
     @Override
+    @Transactional
     public void update(final Student student) {
         final String nativeQuery = "UPDATE students SET full_name = :fullName, age = :age, email = :email, " +
                 "password = :password, is_login = :isLogin, score = :score, final_score = :finalScore, " +

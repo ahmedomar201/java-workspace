@@ -93,6 +93,9 @@ public class StudentServiceImp implements StudentService {
         foundStudent.setAge(studentUpdate.age());
         foundStudent.setPassword(newHashPassword);
         foundStudent.setScore(studentUpdate.score());
+        foundStudent.setFinalScore(studentUpdate.finalScore());
+
+        studentRepository.update(foundStudent);
     }
 
     @Override

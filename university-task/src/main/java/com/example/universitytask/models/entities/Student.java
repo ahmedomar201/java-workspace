@@ -151,7 +151,7 @@ public class Student {
         }
 
         public Student build() {
-            return new Student();
+            return new Student(this);
         }
     }
 }

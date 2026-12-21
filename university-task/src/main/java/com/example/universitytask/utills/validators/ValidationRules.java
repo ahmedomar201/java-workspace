@@ -85,7 +85,7 @@ public final class ValidationRules {
 
     private static void ValidateScore(String score) {
         final float floatScore = Float.parseFloat(score);
-        if (floatScore < 50 || floatScore > 100) {
+        if (floatScore < 0 || floatScore > 100) {
             throw new RuleException("score","Score is not valid");
         }
     }

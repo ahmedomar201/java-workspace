@@ -89,6 +89,8 @@ public class AuthStudentServiceImp implements AuthStudentService {
         }
         foundStudent.login();
 
+        studentRepository.update(foundStudent);
+
     }
 
     @Override
@@ -100,6 +102,8 @@ public class AuthStudentServiceImp implements AuthStudentService {
                         "Student with email: " + email + " not registered"));
 
         foundStudent.logout();
+
+        studentRepository.update(foundStudent);
     }
 
     @Override

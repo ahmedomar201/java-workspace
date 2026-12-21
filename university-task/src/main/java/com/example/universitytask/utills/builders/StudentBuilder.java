@@ -1,6 +1,7 @@
 package com.example.universitytask.utills.builders;
 
 import com.example.universitytask.models.entities.Student;
+import com.example.universitytask.utills.times.TimeHelper;
 
 import static com.example.universitytask.utills.IdHelper.randomId;
 
@@ -23,6 +24,7 @@ public final class StudentBuilder {
                 .age(age)
                 .email(email)
                 .password(hashPassword)
+                .createdAt(TimeHelper.currentTimestamp())
                 .build();
 
     }
