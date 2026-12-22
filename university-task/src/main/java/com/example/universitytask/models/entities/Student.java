@@ -43,6 +43,9 @@ public class Student {
     @Column(name = "created_at")
     private Timestamp createdAt;
 
+    @Column(name = "is_archived",nullable = false)
+    private boolean isArchived;
+
     public void login() {
         isLoggedIn = true;
     }
@@ -78,6 +81,7 @@ public class Student {
         this.score = builder.score;
         this.finalScore = builder.finalScore;
         this.createdAt = builder.createdAt;
+        this.isArchived=builder.isArchived;
     }
 
     public static StudentBuilder builder() {
@@ -103,6 +107,8 @@ public class Student {
         private float finalScore;
 
         private Timestamp createdAt;
+
+        private boolean isArchived;
 
 
         public StudentBuilder id(UUID id) {
@@ -147,6 +153,11 @@ public class Student {
 
         public StudentBuilder createdAt(Timestamp createdAt) {
             this.createdAt = createdAt;
+            return this;
+        }
+
+        public StudentBuilder isArchived(boolean isArchived) {
+            this.isArchived = isArchived;
             return this;
         }
 

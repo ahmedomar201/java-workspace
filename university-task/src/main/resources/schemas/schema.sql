@@ -12,4 +12,4 @@ final_score float
 )
 
 alter table public.students add column created_at timestamp;
-alter table public.students add column is_archived boolean;
+UPDATE public.students SET is_archived = false WHERE is_archived IS NULL;

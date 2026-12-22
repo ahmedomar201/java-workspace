@@ -9,6 +9,7 @@ import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Repository;
 
 import java.util.Collection;
+import java.util.List;
 import java.util.Optional;
 import java.util.UUID;
 
@@ -22,7 +23,7 @@ public class StudentRepositoryImp implements StudentRepository {
     @Transactional
     public Optional<Student> findByEmail(final String email)
             throws StudentException {
-        final String sql = "select s from Student s where s.email=:email";
+        final String sql = "select s from Student s where s.email=:email and s.isArchived= false";
 
         final TypedQuery<Student> typedQuery = entityManager.createQuery(sql, Student.class);
         typedQuery.setParameter("email", email);
@@ -40,9 +41,20 @@ public class StudentRepositoryImp implements StudentRepository {
     @Transactional
     public Optional<Student> findById(final UUID id)
             throws RegisterException {
-                return Optional.ofNullable(entityManager.find(Student.class, id));
+//                return Optional.ofNullable(entityManager.find(Student.class, id));
 
-//        return entityManager.findById(id);
+        final String sql = "select s from Student s where s.id=:id and s.isArchived= false";
+
+        final TypedQuery<Student> typedQuery = entityManager.createQuery(sql, Student.class);
+        typedQuery.setParameter("id", id);
+
+        try {
+            return Optional.of(typedQuery.getSingleResult());
+        } catch (final NoResultException e) {
+            return Optional.empty();
+        } catch (final NonUniqueResultException e) {
+            throw new StudentException("email already exists");
+        }
     }
 
     @Override
@@ -50,7 +62,8 @@ public class StudentRepositoryImp implements StudentRepository {
     public Collection<Student> findAllSortedByAge() {
 
         return entityManager
-                .createQuery("select s from Student s order by s.age", Student.class).getResultList();
+                .createQuery("select s from Student s where s.isArchived=false order by s.age ASC", Student.class)
+                .getResultList();
 
     }
 
@@ -121,5 +134,13 @@ public class StudentRepositoryImp implements StudentRepository {
         query.setParameter("finalScore", student.getFinalScore());
         query.setParameter("createdAt", student.getCreatedAt());
         query.executeUpdate();
+    }
+
+    @Override
+    @Transactional
+    public void updateAll(final List<Student> students) {
+
+        students.forEach(this::update);
+
     }
 }
