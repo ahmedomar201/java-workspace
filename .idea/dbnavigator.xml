@@ -41,7 +41,13 @@
         <tools />
         <mcp-servers />
       </assistant-state>
-      <assistant-state connection-id="8c9fea24-38ba-4554-a10d-9cc4ac2716ba" assistant-type="PUBLIC" default-profile-name="" selected-chat-id="" availability="AVAILABLE" acknowledgement="NONE" selected="true">
+      <assistant-state connection-id="8c9fea24-38ba-4554-a10d-9cc4ac2716ba" assistant-type="PUBLIC" default-profile-name="" selected-chat-id="35F0CFAF9AE04BFD99AA3E7DC7BDA101" availability="AVAILABLE" acknowledgement="ENGAGED" selected="true">
+        <chats>
+          <chat id="35F0CFAF9AE04BFD99AA3E7DC7BDA101" title="" session-signature="" timestamp="1798040978209">
+            <messages />
+            <context mode="DEVELOPMENT" provider="" profile="" model="" action="" interactive="true" />
+          </chat>
+        </chats>
         <tools />
         <mcp-servers />
       </assistant-state>

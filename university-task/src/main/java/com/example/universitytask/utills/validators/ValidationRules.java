@@ -30,18 +30,6 @@ public final class ValidationRules {
         throw new AssertionError("Utility class");
     }
 
-    public static void validate(final ValidationItems rule, final String ruleValue) throws RuleException {
-
-        if (isNullOrBlank(ruleValue)) {
-            throw new RuleException(rule.name(),"Rule is null or blank");
-        }
-
-        final ValidatorService<String> validatorService = findRule(rule).orElseThrow(() ->
-                new RuleException(rule.name(),"Rule is null or blank"));
-
-        validatorService.validate(ruleValue);
-    }
-
     private static Optional<ValidatorService<String>> findRule(final ValidationItems rule) {
 
         return Optional.ofNullable(Rules.get(rule));

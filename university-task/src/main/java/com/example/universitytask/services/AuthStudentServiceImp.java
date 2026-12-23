@@ -33,8 +33,6 @@ public class AuthStudentServiceImp implements AuthStudentService {
             ValidationRules.ValidationException {
         final String methodName = "signup";
 
-        studentRegister.validate();
-
         final Optional<Student> optionalStudent =
                 studentRepository.findByEmail(studentRegister.email());
 
@@ -76,7 +74,6 @@ public class AuthStudentServiceImp implements AuthStudentService {
                 .orElseThrow(() -> new LoginException(
                         "Student with Email: " + studentLogin.email() + " not found"));
 
-        studentLogin.validate();
 
         if (foundStudent.isLoggedIn()) {
             throw new LoginException("Student with Email: " + studentLogin.email() + " is already logged in");

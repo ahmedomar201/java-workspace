@@ -46,6 +46,10 @@ public class Student {
     @Column(name = "is_archived",nullable = false)
     private boolean isArchived;
 
+    @ManyToOne(fetch = FetchType.LAZY, cascade = CascadeType.ALL)
+    @JoinColumn(name = "address_id")
+    private Address address;
+
     public void login() {
         isLoggedIn = true;
     }

@@ -9,7 +9,6 @@
         <outputRelativeToContentRoot value="true" />
         <module name="rest" />
         <module name="data-structures" />
-        <module name="university-task" />
         <module name="service" />
       </profile>
       <profile name="Annotation profile for java-workspace" enabled="true">
@@ -19,6 +18,7 @@
         <processorPath useClasspath="false">
           <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.46/lombok-1.18.46.jar" />
         </processorPath>
+        <module name="university-task" />
         <module name="functional-programming" />
         <module name="design-patterns" />
       </profile>
