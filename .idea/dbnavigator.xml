@@ -86,6 +86,7 @@ alter table public.students add column created_at timestamp;]]></console>
   <component name="DBNavigator.Project.DatabaseFileManager">
     <open-files>
       <object connection-id="8c9fea24-38ba-4554-a10d-9cc4ac2716ba" object-ref="schemas/public/tables/students" />
+      <object connection-id="8c9fea24-38ba-4554-a10d-9cc4ac2716ba" object-ref="schemas/public/tables/addresses" />
     </open-files>
   </component>
   <component name="DBNavigator.Project.DatabasePrerequisiteManager">
@@ -98,6 +99,11 @@ alter table public.students add column created_at timestamp;]]></console>
     <filter-actions connection-id="8c9fea24-38ba-4554-a10d-9cc4ac2716ba" dataset="pg_catalog.pg_aggregate" active-filter-id="" />
     <filter-actions connection-id="8c9fea24-38ba-4554-a10d-9cc4ac2716ba" dataset="public.students" active-filter-id="">
       <filter id="aeb49d29-130e-4d69-a2c5-aefa8b714e25" name="Filter" temporary="false" custom-name="false" type="basic" join-type="AND">
+        <condition column="id" operator="=" value="" active="true" />
+      </filter>
+    </filter-actions>
+    <filter-actions connection-id="8c9fea24-38ba-4554-a10d-9cc4ac2716ba" dataset="public.addresses" active-filter-id="">
+      <filter id="01839894-2eb6-4676-b432-581d2e2980b7" name="Filter" temporary="false" custom-name="false" type="basic" join-type="AND">
         <condition column="id" operator="=" value="" active="true" />
       </filter>
     </filter-actions>

@@ -80,23 +80,7 @@ public class StudentRepositoryImp implements StudentRepository {
     @Override
     @Transactional
     public void save(final Student student) {
-        final String sql = "insert into students " +
-                "(id, full_name, age, email, password, is_login, score, final_score, created_at) " +
-                "values " +
-                "(:id, :fullName, :age, :email, :password, :isLogin, :score, :finalScore, :createdAt)";
-
-        final Query query = entityManager.createNativeQuery(sql);
-        query.setParameter("id", student.getId());
-        query.setParameter("fullName", student.getFullName());
-        query.setParameter("age", student.getAge());
-        query.setParameter("email", student.getEmail());
-        query.setParameter("password", student.getPassword());
-        query.setParameter("isLogin", student.isLoggedIn());
-        query.setParameter("score", student.getScore());
-        query.setParameter("finalScore", student.getFinalScore());
-        query.setParameter("createdAt", student.getCreatedAt());
-
-        query.executeUpdate();
+        entityManager.persist(student);
     }
 
     @Override

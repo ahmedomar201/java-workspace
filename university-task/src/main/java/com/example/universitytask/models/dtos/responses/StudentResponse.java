@@ -1,13 +1,12 @@
 package com.example.universitytask.models.dtos.responses;
 
-import java.util.UUID;
+import java.util.Optional;
 
 public record StudentResponse(
         String fullName,
         int age,
         String email,
-        UUID id
+        Float score,
+        Optional<AddressResponse> optionalAddressResponse
 ) {
-
-
 }

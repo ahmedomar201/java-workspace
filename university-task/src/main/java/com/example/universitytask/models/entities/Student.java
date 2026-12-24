@@ -43,7 +43,7 @@ public class Student {
     @Column(name = "created_at")
     private Timestamp createdAt;
 
-    @Column(name = "is_archived",nullable = false)
+    @Column(name = "is_archived", nullable = false)
     private boolean isArchived;
 
     @ManyToOne(fetch = FetchType.LAZY, cascade = CascadeType.ALL)
@@ -85,7 +85,8 @@ public class Student {
         this.score = builder.score;
         this.finalScore = builder.finalScore;
         this.createdAt = builder.createdAt;
-        this.isArchived=builder.isArchived;
+        this.isArchived = builder.isArchived;
+        this.address = builder.address;
     }
 
     public static StudentBuilder builder() {
@@ -113,6 +114,8 @@ public class Student {
         private Timestamp createdAt;
 
         private boolean isArchived;
+
+        private Address address;
 
 
         public StudentBuilder id(UUID id) {
@@ -162,6 +165,11 @@ public class Student {
 
         public StudentBuilder isArchived(boolean isArchived) {
             this.isArchived = isArchived;
+            return this;
+        }
+
+        public StudentBuilder address(Address address) {
+            this.address = address;
             return this;
         }
 

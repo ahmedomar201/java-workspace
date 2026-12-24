@@ -7,7 +7,6 @@ import com.example.universitytask.models.dtos.responses.GenericResponse;
 import com.example.universitytask.models.dtos.responses.StudentResponse;
 import com.example.universitytask.models.entities.Student;
 import com.example.universitytask.repositories.StudentRepository;
-import com.example.universitytask.utills.builders.StudentBuilder;
 import com.example.universitytask.utills.mappers.StudentMapper;
 import com.example.universitytask.utills.validators.ValidationRules;
 import lombok.RequiredArgsConstructor;
@@ -20,6 +19,7 @@ import java.util.Optional;
 
 import static com.example.universitytask.utills.CredentialsHelper.hashPassword;
 import static com.example.universitytask.utills.NameBuilder.buildFullName;
+import static com.example.universitytask.utills.mappers.StudentMapper.toNewStudent;
 
 @Slf4j
 @Service
@@ -43,24 +43,18 @@ public class AuthStudentServiceImp implements AuthStudentService {
             throw new RegisterException("cannot find email[%s]", logMessage);
         }
 
-        final String fullName =
-                buildFullName(studentRegister.firstName(), studentRegister.secondName());
-        final String hashPassword;
+        final Student student;
         try {
-            hashPassword = hashPassword(studentRegister.password());
+            student = toNewStudent(studentRegister);
         } catch (final CredentialsException e) {
-            final String logMessage =
-                    String.format("%s, Cannot hash the [%s] user password due to: [%s]",
-                            methodName, studentRegister.email(), e.getMessage());
+            final String logMessage = String.format("%s, Cannot hash the [%s] user password due to: [%s]",
+                    methodName, studentRegister.email(), e.getMessage());
+
             throw new RegisterException(e.getMessage(), logMessage);
         }
-        final Student student = StudentBuilder.buildRegisterStudent(
-                studentRegister.email(),
-                studentRegister.age(),
-                fullName, hashPassword
-        );
 
         studentRepository.save(student);
+//        cacheRepository.saveOrUpdateStudentIntoCache(savedStudent);
 
         log.debug("{}, Successfully registered student with email [{}]", methodName, student.getEmail());
 

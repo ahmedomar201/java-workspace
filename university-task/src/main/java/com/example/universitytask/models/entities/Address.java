@@ -6,12 +6,6 @@ import lombok.*;
 import java.util.List;
 import java.util.UUID;
 
-/**
- * Persisted address shared by associated students.
- *
- * @author abdelaziz
-// * @see com.pioneers.jpa.models.dtos.responses.AddressResponse
- */
 @Data
 @Entity
 @Builder
@@ -45,8 +39,8 @@ public class Address {
     @Column(name = "apartment_number", nullable = false)
     private Integer apartmentNumber;
 
-    @Column(name = "is_archived")
-    private Boolean isArchived;
+//    @Column(name = "is_archived")
+//    private Boolean isArchived;
 
     @OneToMany(fetch = FetchType.LAZY, cascade = CascadeType.ALL, mappedBy = "address")
     private List<Student> students;
