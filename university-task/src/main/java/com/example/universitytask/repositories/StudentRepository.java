@@ -2,13 +2,23 @@ package com.example.universitytask.repositories;
 
 import com.example.universitytask.errors.exceptions.RegisterException;
 import com.example.universitytask.models.entities.Student;
+import org.jspecify.annotations.NonNull;
+import org.springframework.data.jpa.repository.EntityGraph;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.data.jpa.repository.Modifying;
+import org.springframework.data.jpa.repository.Query;
+import org.springframework.data.repository.query.Param;
+import org.springframework.stereotype.Repository;
+import org.springframework.transaction.annotation.Transactional;
 
 import java.util.Collection;
 import java.util.List;
 import java.util.Optional;
 import java.util.UUID;
 
-public interface StudentRepository {
+@Repository
+public interface StudentRepository extends JpaRepository<Student, UUID> {
+
     Optional<Student> findByEmail(String email) throws RegisterException;
 
     Optional<Student> findById(UUID id) throws RegisterException;
@@ -17,13 +27,39 @@ public interface StudentRepository {
 
     Collection<Student> findAllSucceeded();
 
-    void save(Student student);
+    @Transactional
+    @Modifying
+    @Query(value = "UPDATE Student s SET s.isArchived = TRUE, s.isLoggedIn = FALSE WHERE s.id = :id")
+    void delete(@Param("id") @NonNull UUID id);;
 
-    void delete(UUID id);
-
+    @Transactional
+    @Modifying
+    @Query(value = "UPDATE Student s SET s.isArchived = TRUE, s.isLoggedIn = FALSE")
     void deleteAll();
 
-    void update(Student student);
+    @Transactional
+    @Modifying
+    @Query("""
+            UPDATE Student s
+            SET s.fullName = :#{#student.fullName},
+                s.age = :#{#student.age},
+                s.email = :#{#student.email},
+                s.password = :#{#student.password},
+                s.isLoggedIn = :#{#student.isLoggedIn()},
+                s.score = :#{#student.score},
+                s.finalScore = :#{#student.finalScore},
+                s.createdAt = :#{#student.createdAt}
+            WHERE s.id = :#{#student.id}
+            """)
+    void update(@Param("student") Student student);
 
-    void updateAll(List<Student> students);
+    List<Student> findAllByFullNameAndAgeGreaterThan(String fullName, int ageIsGreaterThan);
+
+    @EntityGraph(attributePaths = "address")
+    List<Student> findAllByIsArchivedIsFalse();
+
+    List<Student> findAllByIsArchivedIsFalseOrderByAgeAsc();
+
+    @EntityGraph(attributePaths = "address")
+    Optional<Student> findByEmailAndIsArchivedIsFalse(String email);
 }

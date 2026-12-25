@@ -105,20 +105,22 @@ public class StudentServiceImp implements StudentService {
             throw new StudentException("student not found");
         }
 
-        final Student foundStudent = optionalStudent.get();
-        foundStudent.setArchived(true);
+//        final Student foundStudent = optionalStudent.get();
+//        foundStudent.setArchived(true);
 
-        studentRepository.update(foundStudent);
+        studentRepository.delete(id);
     }
 
     @Override
 
     public void deleteAllStudent() {
+//
+//    final List<Student>deleteStudent= studentRepository.findAllSortedByAge().stream()
+//                .peek(student -> student.setArchived(true)).toList();
+//
+//        studentRepository.updateAll(deleteStudent);
 
-    final List<Student>deleteStudent= studentRepository.findAllSortedByAge().stream()
-                .peek(student -> student.setArchived(true)).toList();
-
-        studentRepository.updateAll(deleteStudent);
+        studentRepository.deleteAll();
     }
 
 }
