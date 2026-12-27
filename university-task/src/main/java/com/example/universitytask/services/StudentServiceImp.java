@@ -123,4 +123,14 @@ public class StudentServiceImp implements StudentService {
         studentRepository.deleteAll();
     }
 
+    @Override
+   public List<StudentResponse> findAllPagination(int page, int pageSize) throws StudentException{
+
+        return studentRepository.findAllPagination(page,pageSize)
+                .stream()
+                .map(StudentMapper::toStudentResponse)
+                .toList();
+    }
+
+
 }

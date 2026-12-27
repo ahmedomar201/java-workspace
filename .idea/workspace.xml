@@ -8,9 +8,12 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="3c2c5700-be0b-4eb9-9216-f9d9d90e499c" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/dbnavigator.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dbnavigator.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/university-task/src/main/java/com/example/universitytask/controllers/StudentController.java" beforeDir="false" afterPath="$PROJECT_DIR$/university-task/src/main/java/com/example/universitytask/controllers/StudentController.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/university-task/src/main/java/com/example/universitytask/repositories/StudentRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/university-task/src/main/java/com/example/universitytask/repositories/StudentRepository.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/university-task/src/main/java/com/example/universitytask/repositories/StudentRepositoryImp.java" beforeDir="false" afterPath="$PROJECT_DIR$/university-task/src/main/java/com/example/universitytask/repositories/StudentRepositoryImp.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/university-task/src/main/java/com/example/universitytask/services/StudentService.java" beforeDir="false" afterPath="$PROJECT_DIR$/university-task/src/main/java/com/example/universitytask/services/StudentService.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/university-task/src/main/java/com/example/universitytask/services/StudentServiceImp.java" beforeDir="false" afterPath="$PROJECT_DIR$/university-task/src/main/java/com/example/universitytask/services/StudentServiceImp.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -60,6 +63,9 @@
     &quot;accountId&quot;: &quot;3efd77ff-ca4a-47e2-92ea-14fcc973761a&quot;
   }
 }</component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/university-task/src/main/java/com/example/universitytask/repositories/StudentRepository.java" root0="FORCE_HIGHLIGHTING" />
+  </component>
   <component name="MavenRunner">
     <option name="jreName" value="openjdk-26" />
   </component>
@@ -70,64 +76,64 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.000000000649478" />
-      <entry key="S2" value="1.0050482532446778" />
-      <entry key="S5" value="1.1205751750708868" />
-      <entry key="S10" value="1.3480855011306103" />
-      <entry key="S30" value="1.9077614715401054" />
-      <entry key="S60" value="2.908884501035846" />
-      <entry key="M2" value="4.796478350131279" />
-      <entry key="M5" value="7.743599169941188" />
-      <entry key="M10" value="9.521302011108657" />
-      <entry key="M15" value="10.433975095085037" />
-      <entry key="M30" value="12.794597779329134" />
-      <entry key="H1" value="16.930383750951094" />
-      <entry key="H2" value="23.4959397582792" />
-      <entry key="H4" value="38.74890708210954" />
-      <entry key="D1" value="280.30071502887245" />
-      <entry key="W1" value="849.4461017145028" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0" />
+      <entry key="S60" value="1.0" />
+      <entry key="M2" value="1.0000000000056644" />
+      <entry key="M5" value="1.0000830182570668" />
+      <entry key="M10" value="1.0203624851350388" />
+      <entry key="M15" value="1.1275011202392582" />
+      <entry key="M30" value="1.8102060795748125" />
+      <entry key="H1" value="3.511587021025529" />
+      <entry key="H2" value="8.142066476944834" />
+      <entry key="H4" value="20.158525808937043" />
+      <entry key="D1" value="234.3081129321666" />
+      <entry key="W1" value="841.9232505784173" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="1.1848291346348485E-74" />
-      <entry key="S2" value="3.2992401685284464E-19" />
-      <entry key="S5" value="4.049165956483643E-8" />
-      <entry key="S10" value="2.012462992291204E-4" />
-      <entry key="S30" value="0.06332106978903196" />
-      <entry key="S60" value="0.3822506078510218" />
-      <entry key="M2" value="1.3381559758260215" />
-      <entry key="M5" value="3.6009572935796768" />
-      <entry key="M10" value="5.50750452333038" />
-      <entry key="M15" value="6.725730835721974" />
-      <entry key="M30" value="10.649105113277379" />
-      <entry key="H1" value="18.117764999102082" />
-      <entry key="H2" value="27.935959507909118" />
-      <entry key="H4" value="42.72789852455796" />
-      <entry key="D1" value="236.10582189493198" />
-      <entry key="W1" value="707.9195944079638" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="3.6397344317794494E-186" />
+      <entry key="S60" value="5.163153220169427E-93" />
+      <entry key="M2" value="2.6245485479455147E-46" />
+      <entry key="M5" value="3.3425264459051E-18" />
+      <entry key="M10" value="8.399072311006227E-9" />
+      <entry key="M15" value="1.1602321762112072E-5" />
+      <entry key="M30" value="0.01622497434593186" />
+      <entry key="H1" value="0.6281862910401913" />
+      <entry key="H2" value="4.642124671558044" />
+      <entry key="H4" value="16.946917352940694" />
+      <entry key="D1" value="197.10756920241758" />
+      <entry key="W1" value="702.0655624831469" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9075191553171609" />
-      <entry key="MS500" value="0.9807790046220234" />
-      <entry key="S2" value="1.000176580448948" />
-      <entry key="S5" value="1.118335757098622" />
-      <entry key="S10" value="1.3467812832832737" />
-      <entry key="S30" value="1.9573308742913118" />
-      <entry key="S60" value="3.2585770421165257" />
-      <entry key="M2" value="6.0927227281739995" />
-      <entry key="M5" value="11.309612527415448" />
-      <entry key="M10" value="15.00475339301906" />
-      <entry key="M15" value="17.1411674260576" />
-      <entry key="M30" value="23.430989004697608" />
-      <entry key="H1" value="35.0387008773729" />
-      <entry key="H2" value="51.42494364630255" />
-      <entry key="H4" value="81.47122773339991" />
-      <entry key="D1" value="516.4006926555951" />
-      <entry key="W1" value="1557.3632479649852" />
+      <entry key="MS100" value="0.04181023608706601" />
+      <entry key="MS500" value="0.5299763916986409" />
+      <entry key="S2" value="0.8532260981120674" />
+      <entry key="S5" value="0.9384813627165387" />
+      <entry key="S10" value="0.9687524775279487" />
+      <entry key="S30" value="0.9894737459279483" />
+      <entry key="S60" value="0.9947229493320984" />
+      <entry key="M2" value="0.9973579845488563" />
+      <entry key="M5" value="0.9990252542755296" />
+      <entry key="M10" value="1.0198189136977023" />
+      <entry key="M15" value="1.1270989816346055" />
+      <entry key="M30" value="1.8260496991564097" />
+      <entry key="H1" value="4.139174442169625" />
+      <entry key="H2" value="12.782924906478527" />
+      <entry key="H4" value="37.103294554330084" />
+      <entry key="D1" value="431.4109063023026" />
+      <entry key="W1" value="1543.9864005699392" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
-    <option name="selectedTabId" value="ProjectErrors" />
+    <option name="selectedTabId" value="CurrentFile" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 6

@@ -1,5 +1,6 @@
 package com.example.universitytask.services;
 
+import com.example.universitytask.errors.exceptions.StudentException;
 import com.example.universitytask.models.dtos.requests.StudentUpdate;
 import com.example.universitytask.models.dtos.responses.StudentResponse;
 
@@ -19,4 +20,6 @@ public interface StudentService {
     void deleteStudent(UUID id);
 
     void deleteAllStudent();
+
+    List<StudentResponse> findAllPagination(int page, int pageSize) throws StudentException;
 }

@@ -16,8 +16,15 @@ import java.util.List;
 import java.util.Optional;
 import java.util.UUID;
 
+/**
+ * Contract to interact with the DB throw CRUD operations.
+ *
+ * @author Ahmned
+ * @see StudentRepositoryImp
+ */
+
 @Repository
-public interface StudentRepository extends JpaRepository<Student, UUID> {
+public interface StudentRepository  {
 
     Optional<Student> findByEmail(String email) throws RegisterException;
 
@@ -27,16 +34,30 @@ public interface StudentRepository extends JpaRepository<Student, UUID> {
 
     Collection<Student> findAllSucceeded();
 
+
+    /**
+     * Delete Student by the primary key.
+     * @param id The Primary Key and must not be {@literal null}.
+     */
     @Transactional
     @Modifying
     @Query(value = "UPDATE Student s SET s.isArchived = TRUE, s.isLoggedIn = FALSE WHERE s.id = :id")
     void delete(@Param("id") @NonNull UUID id);;
 
+    /**
+     * Delete All students from the DB.
+     */
     @Transactional
     @Modifying
     @Query(value = "UPDATE Student s SET s.isArchived = TRUE, s.isLoggedIn = FALSE")
     void deleteAll();
 
+
+    /**
+     * Update Student in the DB.
+     *
+     * @param student new student need to be updated.
+     */
     @Transactional
     @Modifying
     @Query("""
@@ -53,13 +74,18 @@ public interface StudentRepository extends JpaRepository<Student, UUID> {
             """)
     void update(@Param("student") Student student);
 
-    List<Student> findAllByFullNameAndAgeGreaterThan(String fullName, int ageIsGreaterThan);
+//    List<Student> findAllByFullNameAndAgeGreaterThan(String fullName, int ageIsGreaterThan);
+//
+//    @EntityGraph(attributePaths = "address")
+//    List<Student> findAllByIsArchivedIsFalse();
+//
+//    List<Student> findAllByIsArchivedIsFalseOrderByAgeAsc();
+//
+//    @EntityGraph(attributePaths = "address")
+//    Optional<Student> findByEmailAndIsArchivedIsFalse(String email);
 
-    @EntityGraph(attributePaths = "address")
-    List<Student> findAllByIsArchivedIsFalse();
+    Collection<Student> findAllPagination(int page, int pageSize);
 
-    List<Student> findAllByIsArchivedIsFalseOrderByAgeAsc();
+    void save(Student student);
 
-    @EntityGraph(attributePaths = "address")
-    Optional<Student> findByEmailAndIsArchivedIsFalse(String email);
 }

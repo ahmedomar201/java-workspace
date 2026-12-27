@@ -60,4 +60,11 @@ public class StudentController {
     public Collection<StudentResponse> findAllSucceedStudentApi() {
         return studentService.findAllSucceedStudent();
     }
+
+
+    @GetMapping("getAllPagination")
+    public List<StudentResponse> getAllStudentPagination
+            (@RequestParam final int page, @RequestParam final int pageSize) {
+        return studentService.findAllPagination(page, pageSize);
+    }
 }
