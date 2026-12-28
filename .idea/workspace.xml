@@ -8,13 +8,17 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="3c2c5700-be0b-4eb9-9216-f9d9d90e499c" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/design-patterns/src/main/java/com/example/designpatterns/chainofresponsipility/ChainOfResponsibilityException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/design-patterns/src/main/java/com/example/designpatterns/chainofresponsipility/FirstHandler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/design-patterns/src/main/java/com/example/designpatterns/chainofresponsipility/ForthHandler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/design-patterns/src/main/java/com/example/designpatterns/chainofresponsipility/Handler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/design-patterns/src/main/java/com/example/designpatterns/chainofresponsipility/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/design-patterns/src/main/java/com/example/designpatterns/chainofresponsipility/SecondHandler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/design-patterns/src/main/java/com/example/designpatterns/chainofresponsipility/ThirdHandler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/university-task/src/main/resources/db/changelogs/create-student-table.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/dbnavigator.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dbnavigator.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/university-task/src/main/java/com/example/universitytask/controllers/StudentController.java" beforeDir="false" afterPath="$PROJECT_DIR$/university-task/src/main/java/com/example/universitytask/controllers/StudentController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/university-task/src/main/java/com/example/universitytask/repositories/StudentRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/university-task/src/main/java/com/example/universitytask/repositories/StudentRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/university-task/src/main/java/com/example/universitytask/repositories/StudentRepositoryImp.java" beforeDir="false" afterPath="$PROJECT_DIR$/university-task/src/main/java/com/example/universitytask/repositories/StudentRepositoryImp.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/university-task/src/main/java/com/example/universitytask/services/StudentService.java" beforeDir="false" afterPath="$PROJECT_DIR$/university-task/src/main/java/com/example/universitytask/services/StudentService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/university-task/src/main/java/com/example/universitytask/services/StudentServiceImp.java" beforeDir="false" afterPath="$PROJECT_DIR$/university-task/src/main/java/com/example/universitytask/services/StudentServiceImp.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/design-patterns/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/design-patterns/pom.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -42,9 +46,9 @@
         <option value="AnnotationType" />
         <option value="Exception" />
         <option value="Enum" />
+        <option value="Record" />
         <option value="Interface" />
         <option value="Class" />
-        <option value="Record" />
       </list>
     </option>
   </component>
@@ -80,56 +84,56 @@
       <entry key="S2" value="1.0" />
       <entry key="S5" value="1.0" />
       <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0" />
-      <entry key="S60" value="1.0" />
-      <entry key="M2" value="1.0000000000056644" />
-      <entry key="M5" value="1.0000830182570668" />
-      <entry key="M10" value="1.0203624851350388" />
-      <entry key="M15" value="1.1275011202392582" />
-      <entry key="M30" value="1.8102060795748125" />
-      <entry key="H1" value="3.511587021025529" />
-      <entry key="H2" value="8.142066476944834" />
-      <entry key="H4" value="20.158525808937043" />
-      <entry key="D1" value="234.3081129321666" />
-      <entry key="W1" value="841.9232505784173" />
+      <entry key="S30" value="1.0000000000000075" />
+      <entry key="S60" value="1.0000000865894731" />
+      <entry key="M2" value="1.0002947552240167" />
+      <entry key="M5" value="1.060079362847302" />
+      <entry key="M10" value="2.0188726582193235" />
+      <entry key="M15" value="4.229532028711238" />
+      <entry key="M30" value="12.92948433758447" />
+      <entry key="H1" value="27.17153658650451" />
+      <entry key="H2" value="43.131643375471995" />
+      <entry key="H4" value="61.06485741281606" />
+      <entry key="D1" value="266.4304487665055" />
+      <entry key="W1" value="891.4232167617395" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
       <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="3.6397344317794494E-186" />
-      <entry key="S60" value="5.163153220169427E-93" />
-      <entry key="M2" value="2.6245485479455147E-46" />
-      <entry key="M5" value="3.3425264459051E-18" />
-      <entry key="M10" value="8.399072311006227E-9" />
-      <entry key="M15" value="1.1602321762112072E-5" />
-      <entry key="M30" value="0.01622497434593186" />
-      <entry key="H1" value="0.6281862910401913" />
-      <entry key="H2" value="4.642124671558044" />
-      <entry key="H4" value="16.946917352940694" />
-      <entry key="D1" value="197.10756920241758" />
-      <entry key="W1" value="702.0655624831469" />
+      <entry key="S5" value="1.2086026216980687E-174" />
+      <entry key="S10" value="1.5077682150636278E-87" />
+      <entry key="S30" value="2.980431138059104E-29" />
+      <entry key="S60" value="1.4154161325911164E-14" />
+      <entry key="M2" value="4.015099755801434E-7" />
+      <entry key="M5" value="0.016343748077087054" />
+      <entry key="M10" value="0.63319219627864" />
+      <entry key="M15" value="2.221406258977923" />
+      <entry key="M30" value="8.316076844845341" />
+      <entry key="H1" value="17.194051450324785" />
+      <entry key="H2" value="26.24220922042587" />
+      <entry key="H4" value="38.20526436893076" />
+      <entry key="D1" value="206.90343460307994" />
+      <entry key="W1" value="725.7790536468699" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.04181023608706601" />
-      <entry key="MS500" value="0.5299763916986409" />
-      <entry key="S2" value="0.8532260981120674" />
-      <entry key="S5" value="0.9384813627165387" />
-      <entry key="S10" value="0.9687524775279487" />
-      <entry key="S30" value="0.9894737459279483" />
-      <entry key="S60" value="0.9947229493320984" />
-      <entry key="M2" value="0.9973579845488563" />
-      <entry key="M5" value="0.9990252542755296" />
-      <entry key="M10" value="1.0198189136977023" />
-      <entry key="M15" value="1.1270989816346055" />
-      <entry key="M30" value="1.8260496991564097" />
-      <entry key="H1" value="4.139174442169625" />
-      <entry key="H2" value="12.782924906478527" />
-      <entry key="H4" value="37.103294554330084" />
-      <entry key="D1" value="431.4109063023026" />
-      <entry key="W1" value="1543.9864005699392" />
+      <entry key="MS100" value="0.9201876506248751" />
+      <entry key="MS500" value="0.9835020740262483" />
+      <entry key="S2" value="0.9958497530944581" />
+      <entry key="S5" value="0.9983378297043665" />
+      <entry key="S10" value="0.999168569213607" />
+      <entry key="S30" value="0.9997227795604726" />
+      <entry key="S60" value="0.9998614667519885" />
+      <entry key="M2" value="1.0002258208478259" />
+      <entry key="M5" value="1.0762833972117376" />
+      <entry key="M10" value="2.6498372788656774" />
+      <entry key="M15" value="6.44565959094783" />
+      <entry key="M30" value="21.235339751330475" />
+      <entry key="H1" value="44.354645017778495" />
+      <entry key="H2" value="69.36533729293676" />
+      <entry key="H4" value="99.26406641752928" />
+      <entry key="D1" value="473.3287313047994" />
+      <entry key="W1" value="1617.1997546212808" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -142,66 +146,68 @@
   <component name="ProjectViewState">
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
-    &quot;Application.org.example.functionalprogramming.utils.Main.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.CalculatorTest.AddTwoPositiveNumbers.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.CalculatorTest.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.CalculatorTest.testAddNumbers.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.DiscountServiceImpTest.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.DiscountServiceImpTest.testApplyDiscount_whenLaptopRuleAndQuantityApplied_then500DiscountAnd5PercentApplied.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.DiscountServiceImpTest.testApplyDiscount_whenLaptopRuleApplied_then500DiscountApplied.executor&quot;: &quot;Run&quot;,
-    &quot;Maven.data-structures [clean,compile].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.functional-programming [clean,compile].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.functional-programming [clean,package].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.java-workspace [clean,compile].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.java-workspace [clean,package].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.university-task [clean,compile].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.university-task [clean,install].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.university-task [clean,package].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.university-task [clean].executor&quot;: &quot;Run&quot;,
-    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
-    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
-    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
-    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;Spring Boot.FunctionalProgrammingApplication.executor&quot;: &quot;Run&quot;,
-    &quot;Spring Boot.UniversityTaskApplication.executor&quot;: &quot;Run&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;dart.analysis.tool.window.visible&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/ahmed/java-workspace&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.28846154&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.21531099&quot;,
-    &quot;run.configurations.included.in.services&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settings.project.maven.runner&quot;,
-    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Run",
+    "Application.org.example.functionalprogramming.utils.Main.executor": "Run",
+    "JUnit.CalculatorTest.AddTwoPositiveNumbers.executor": "Run",
+    "JUnit.CalculatorTest.executor": "Run",
+    "JUnit.CalculatorTest.testAddNumbers.executor": "Run",
+    "JUnit.DiscountServiceImpTest.executor": "Run",
+    "JUnit.DiscountServiceImpTest.testApplyDiscount_whenLaptopRuleAndQuantityApplied_then500DiscountAnd5PercentApplied.executor": "Run",
+    "JUnit.DiscountServiceImpTest.testApplyDiscount_whenLaptopRuleApplied_then500DiscountApplied.executor": "Run",
+    "Maven.data-structures [clean,compile].executor": "Run",
+    "Maven.functional-programming [clean,compile].executor": "Run",
+    "Maven.functional-programming [clean,package].executor": "Run",
+    "Maven.java-workspace [clean,compile].executor": "Run",
+    "Maven.java-workspace [clean,package].executor": "Run",
+    "Maven.university-task [clean,compile].executor": "Run",
+    "Maven.university-task [clean,install].executor": "Run",
+    "Maven.university-task [clean,package].executor": "Run",
+    "Maven.university-task [clean].executor": "Run",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Spring Boot.FunctionalProgrammingApplication.executor": "Run",
+    "Spring Boot.UniversityTaskApplication.executor": "Run",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "dart.analysis.tool.window.visible": "false",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/ahmed/java-workspace",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.28846154",
+    "project.structure.side.proportion": "0.21531099",
+    "run.configurations.included.in.services": "true",
+    "settings.editor.selected.configurable": "reference.settings.project.maven.runner",
+    "to.speed.mode.migration.done": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\ahmed\java-workspace\functional-programming\src\main\java\org\example\functionalprogramming\utils" />
       <recent name="C:\Users\ahmed\java-workspace\university-task\src\main\resources" />
     </key>
     <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.example.designpatterns.chainofresponsipility" />
       <recent name="com.example.universitytask.repositories" />
       <recent name="com.example.universitytask.utills.mappers" />
       <recent name="com.example.universitytask.models.entities" />
       <recent name="org.example.functionalprogramming.discount.service" />
-      <recent name="org.example.functionalprogramming.utils" />
     </key>
   </component>
   <component name="RunDashboard">
@@ -226,19 +232,16 @@
       </map>
     </option>
   </component>
-  <component name="RunManager" selected="Spring Boot.UniversityTaskApplication">
-    <configuration name="CalculatorTest.AddTwoPositiveNumbers" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="functional-programming" />
+  <component name="RunManager" selected="Application.Main">
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.example.designpatterns.chainofresponsipility.Main" />
+      <module name="design-patterns" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="org.example.functionalprogramming.discount.*" />
+          <option name="PATTERN" value="com.example.designpatterns.chainofresponsipility.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
-      <option name="PACKAGE_NAME" value="org.example.functionalprogramming.discount" />
-      <option name="MAIN_CLASS_NAME" value="org.example.functionalprogramming.discount.CalculatorTest" />
-      <option name="METHOD_NAME" value="AddTwoPositiveNumbers" />
-      <option name="TEST_OBJECT" value="method" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -336,11 +339,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.Main" />
         <item itemvalue="JUnit.DiscountServiceImpTest" />
         <item itemvalue="JUnit.DiscountServiceImpTest.testApplyDiscount_whenLaptopRuleAndQuantityApplied_then500DiscountAnd5PercentApplied" />
         <item itemvalue="JUnit.DiscountServiceImpTest.testApplyDiscount_whenLaptopRuleApplied_then500DiscountApplied" />
         <item itemvalue="JUnit.CalculatorTest.testAddNumbers" />
-        <item itemvalue="JUnit.CalculatorTest.AddTwoPositiveNumbers" />
       </list>
     </recent_temporary>
   </component>
