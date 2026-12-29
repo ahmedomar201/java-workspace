@@ -8,17 +8,16 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="3c2c5700-be0b-4eb9-9216-f9d9d90e499c" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/design-patterns/src/main/java/com/example/designpatterns/chainofresponsipility/ChainOfResponsibilityException.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/design-patterns/src/main/java/com/example/designpatterns/chainofresponsipility/FirstHandler.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/design-patterns/src/main/java/com/example/designpatterns/chainofresponsipility/ForthHandler.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/design-patterns/src/main/java/com/example/designpatterns/chainofresponsipility/Handler.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/design-patterns/src/main/java/com/example/designpatterns/chainofresponsipility/Main.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/design-patterns/src/main/java/com/example/designpatterns/chainofresponsipility/SecondHandler.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/design-patterns/src/main/java/com/example/designpatterns/chainofresponsipility/ThirdHandler.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/university-task/src/main/resources/db/changelogs/create-student-table.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/university-task/src/main/resources/db/changelog-master.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/university-task/src/main/resources/db/changelogs/02-create-address-table.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/university-task/src/main/resources/db/changelogs/03-add-relation_between_students_addresses.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/university-task/src/main/resources/db/changelogs/04-add-dummy-data.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/dbnavigator.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dbnavigator.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/design-patterns/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/design-patterns/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/university-task/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/university-task/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/university-task/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/university-task/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/university-task/src/main/resources/db/changelogs/create-student-table.xml" beforeDir="false" afterPath="$PROJECT_DIR$/university-task/src/main/resources/db/changelogs/01-create-student-table.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -80,60 +79,60 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0000000000000075" />
-      <entry key="S60" value="1.0000000865894731" />
-      <entry key="M2" value="1.0002947552240167" />
-      <entry key="M5" value="1.060079362847302" />
-      <entry key="M10" value="2.0188726582193235" />
-      <entry key="M15" value="4.229532028711238" />
-      <entry key="M30" value="12.92948433758447" />
-      <entry key="H1" value="27.17153658650451" />
-      <entry key="H2" value="43.131643375471995" />
-      <entry key="H4" value="61.06485741281606" />
-      <entry key="D1" value="266.4304487665055" />
-      <entry key="W1" value="891.4232167617395" />
+      <entry key="MS500" value="1.0000066754560164" />
+      <entry key="S2" value="1.072355131976078" />
+      <entry key="S5" value="1.5210825658315126" />
+      <entry key="S10" value="2.0522063655873115" />
+      <entry key="S30" value="2.925142765860378" />
+      <entry key="S60" value="3.360571385613624" />
+      <entry key="M2" value="3.648299479001094" />
+      <entry key="M5" value="4.010409714013687" />
+      <entry key="M10" value="5.234051921262764" />
+      <entry key="M15" value="6.63665098891038" />
+      <entry key="M30" value="9.952932900033307" />
+      <entry key="H1" value="14.765953472031388" />
+      <entry key="H2" value="26.175374639057495" />
+      <entry key="H4" value="51.00591664604484" />
+      <entry key="D1" value="269.2347610240883" />
+      <entry key="W1" value="919.9007325522768" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="1.2086026216980687E-174" />
-      <entry key="S10" value="1.5077682150636278E-87" />
-      <entry key="S30" value="2.980431138059104E-29" />
-      <entry key="S60" value="1.4154161325911164E-14" />
-      <entry key="M2" value="4.015099755801434E-7" />
-      <entry key="M5" value="0.016343748077087054" />
-      <entry key="M10" value="0.63319219627864" />
-      <entry key="M15" value="2.221406258977923" />
-      <entry key="M30" value="8.316076844845341" />
-      <entry key="H1" value="17.194051450324785" />
-      <entry key="H2" value="26.24220922042587" />
-      <entry key="H4" value="38.20526436893076" />
-      <entry key="D1" value="206.90343460307994" />
-      <entry key="W1" value="725.7790536468699" />
+      <entry key="S2" value="3.262913767940932E-262" />
+      <entry key="S5" value="2.5435614754337507E-105" />
+      <entry key="S10" value="5.043373350678839E-53" />
+      <entry key="S30" value="3.6946534296831765E-18" />
+      <entry key="S60" value="1.9221481289648767E-9" />
+      <entry key="M2" value="4.384230980417064E-5" />
+      <entry key="M5" value="0.018061647854473242" />
+      <entry key="M10" value="0.1343936302631152" />
+      <entry key="M15" value="0.262373053062144" />
+      <entry key="M30" value="0.5136313720057053" />
+      <entry key="H1" value="0.9394099222191538" />
+      <entry key="H2" value="3.8393281989957333" />
+      <entry key="H4" value="13.823081528827196" />
+      <entry key="D1" value="173.64838075304917" />
+      <entry key="W1" value="708.259629664694" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9201876506248751" />
-      <entry key="MS500" value="0.9835020740262483" />
-      <entry key="S2" value="0.9958497530944581" />
-      <entry key="S5" value="0.9983378297043665" />
-      <entry key="S10" value="0.999168569213607" />
-      <entry key="S30" value="0.9997227795604726" />
-      <entry key="S60" value="0.9998614667519885" />
-      <entry key="M2" value="1.0002258208478259" />
-      <entry key="M5" value="1.0762833972117376" />
-      <entry key="M10" value="2.6498372788656774" />
-      <entry key="M15" value="6.44565959094783" />
-      <entry key="M30" value="21.235339751330475" />
-      <entry key="H1" value="44.354645017778495" />
-      <entry key="H2" value="69.36533729293676" />
-      <entry key="H4" value="99.26406641752928" />
-      <entry key="D1" value="473.3287313047994" />
-      <entry key="W1" value="1617.1997546212808" />
+      <entry key="MS100" value="0.9526379980439373" />
+      <entry key="MS500" value="0.9903494740848026" />
+      <entry key="S2" value="1.069739320150716" />
+      <entry key="S5" value="1.5195645835072706" />
+      <entry key="S10" value="2.0511627581425613" />
+      <entry key="S30" value="2.9246202432636608" />
+      <entry key="S60" value="3.3602626200409627" />
+      <entry key="M2" value="3.6481700062628244" />
+      <entry key="M5" value="4.027909736971788" />
+      <entry key="M10" value="5.36654084618529" />
+      <entry key="M15" value="6.896543192065714" />
+      <entry key="M30" value="10.464123869739367" />
+      <entry key="H1" value="15.703505468787169" />
+      <entry key="H2" value="30.01270868779347" />
+      <entry key="H4" value="64.8263909716297" />
+      <entry key="D1" value="442.8787400407948" />
+      <entry key="W1" value="1628.1578957577603" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -181,7 +180,7 @@
     "git-widget-placeholder": "main",
     "junie.onboarding.icon.badge.shown": "true",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/ahmed/java-workspace",
+    "last_opened_file_path": "C:/Users/ahmed/java-workspace/university-task/src/main/resources/db/changelogs",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
@@ -199,6 +198,7 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\ahmed\java-workspace\university-task\src\main\resources\db\changelogs" />
       <recent name="C:\Users\ahmed\java-workspace\functional-programming\src\main\java\org\example\functionalprogramming\utils" />
       <recent name="C:\Users\ahmed\java-workspace\university-task\src\main\resources" />
     </key>
@@ -232,7 +232,7 @@
       </map>
     </option>
   </component>
-  <component name="RunManager" selected="Application.Main">
+  <component name="RunManager" selected="Spring Boot.UniversityTaskApplication">
     <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.example.designpatterns.chainofresponsipility.Main" />
       <module name="design-patterns" />
@@ -366,6 +366,17 @@
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
