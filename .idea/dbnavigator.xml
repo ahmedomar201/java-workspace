@@ -80,7 +80,7 @@ final_score float
 alter table public.students add column created_at timestamp;
 
 
-DROP TABLE IF EXISTS public.addresses, public.students CASCADE;]]></console>
+DROP TABLE IF EXISTS public.addresses, public.students, public.databasechangelog, public.databasechangeloglock CASCADE;]]></console>
     </connection>
   </component>
   <component name="DBNavigator.Project.DatabaseEditorStateManager">
@@ -89,10 +89,7 @@ DROP TABLE IF EXISTS public.addresses, public.students CASCADE;]]></console>
     </last-used-providers>
   </component>
   <component name="DBNavigator.Project.DatabaseFileManager">
-    <open-files>
-      <object connection-id="8c9fea24-38ba-4554-a10d-9cc4ac2716ba" object-ref="schemas/public/tables/addresses" />
-      <object connection-id="8c9fea24-38ba-4554-a10d-9cc4ac2716ba" object-ref="schemas/public/tables/students" />
-    </open-files>
+    <open-files />
   </component>
   <component name="DBNavigator.Project.DatabasePrerequisiteManager">
     <prerequisites />
@@ -101,6 +98,7 @@ DROP TABLE IF EXISTS public.addresses, public.students CASCADE;]]></console>
     <connection id="8c9fea24-38ba-4554-a10d-9cc4ac2716ba" />
   </component>
   <component name="DBNavigator.Project.DatasetFilterManager">
+    <filter-actions connection-id="8c9fea24-38ba-4554-a10d-9cc4ac2716ba" dataset="public.databasechangeloglock" active-filter-id="EMPTY_FILTER" />
     <filter-actions connection-id="8c9fea24-38ba-4554-a10d-9cc4ac2716ba" dataset="pg_catalog.pg_aggregate" active-filter-id="" />
     <filter-actions connection-id="8c9fea24-38ba-4554-a10d-9cc4ac2716ba" dataset="public.students" active-filter-id="EMPTY_FILTER">
       <filter id="aeb49d29-130e-4d69-a2c5-aefa8b714e25" name="Filter" temporary="false" custom-name="false" type="basic" join-type="AND">
@@ -112,7 +110,7 @@ DROP TABLE IF EXISTS public.addresses, public.students CASCADE;]]></console>
         <condition column="id" operator="=" value="" active="true" />
       </filter>
     </filter-actions>
-    <filter-actions connection-id="8c9fea24-38ba-4554-a10d-9cc4ac2716ba" dataset="public.databasechangelog" active-filter-id="b7947a1d-5e8b-427b-bb87-69bf2a599e4b">
+    <filter-actions connection-id="8c9fea24-38ba-4554-a10d-9cc4ac2716ba" dataset="public.databasechangelog" active-filter-id="EMPTY_FILTER">
       <filter id="b7947a1d-5e8b-427b-bb87-69bf2a599e4b" name="Filter" temporary="false" custom-name="false" type="basic" join-type="AND">
         <condition column="author" operator="=" value="" active="true" />
       </filter>
